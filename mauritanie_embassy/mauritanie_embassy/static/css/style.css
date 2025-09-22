@@ -1,0 +1,39 @@
+body {
+    font-family: 'Tahoma', sans-serif;
+    background-color: #f9f9f9;
+    direction: rtl;
+    text-align: right;
+}
+
+.navbar {
+    margin-bottom: 30px;
+}
+
+.nav-link {
+    color: white !important;
+    margin-right: 15px;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important;
+}
+
+.container {
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+}
+
+h1, h2, h3 {
+    color: #006400;
+}
+
+.btn {
+    background-color: #006400;
+    color: white;
+    border: none;
+}
+
+.btn:hover {
+    background-color: #004d00;
+}

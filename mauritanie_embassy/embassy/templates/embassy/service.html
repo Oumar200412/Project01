@@ -1,0 +1,49 @@
+{% extends "embassy/base.html" %}
+{% load static %}
+{% block content%}
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>الخدمات</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container mt-4">
+    <h2>الخدمات القنصلية</h2>
+    <ul>
+        <li>إصدار وتجديد جوازات السفر</li>
+        <li>التصديقات والوثائق الرسمية</li>
+        <li>خدمات الأحوال المدنية (زواج، ولادة، وفاة)</li>
+        <li>المساعدة للمواطنين في حالات الطوارئ</li>
+    </ul>
+</div>
+
+
+
+
+
+
+
+<li class="nav-item dropdown">
+  <a class="nav-link dropdown-toggle" href="#" id="consularDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  شؤون قنصلية   
+  </a>
+  <ul class="dropdown-menu text-end" aria-labelledby="consularDropdown">
+    <li><a class="dropdown-item" href="{% url 'visa' %}">إجراءات الحصول على تأشيرة الدخول لموريتانيا</a></li>
+    <li><a class="dropdown-item" href="{% url 'passport' %}">إجراءات تجديد جواز سفر</a></li>
+    <li><a class="dropdown-item" href="{% url 'consular' %}">أنواع الوثائق القنصلية</a></li>
+
+  </ul>
+</li>
+
+</body>
+ 
+
+{% endblock content %}
+
+
+
+

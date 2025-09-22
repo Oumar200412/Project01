@@ -1,0 +1,45 @@
+{% extends "embassy/base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="container">
+    <div class="text-center mb-4">
+        <h1>مرحبًا بكم في سفارة الجمهورية الإسلامية الموريتانية بكندا</h1>
+        <p>تجدون هنا أحدث المعلومات والخدمات المتاحة للمواطنين الموريتانيين في كندا.</p>
+    </div>
+
+    <div class="row text-center">
+        <div class="col-md-4">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">تسجيل المواطنين</h5>
+                    <p class="card-text">سجل بياناتك لتسهيل تواصلك مع السفارة.</p>
+                    <a href="/home/" class="btn btn-success">التسجيل الآن</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">الخدمات</h5>
+                    <p class="card-text">تعرف على مختلف الخدمات التي تقدمها السفارة.</p>
+                    <a href="/service/" class="btn btn-success">عرض الخدمات</a>
+                </div>
+            </div>
+        </div>
+                  <div class="col-md-4">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">الإعلانات</h5>
+                    <p class="card-text">تابع آخر الإعلانات والتنبيهات الرسمية.</p>
+                    <a href="/index/" class="btn btn-success">عرض الإعلانات</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+{% endblock content %}

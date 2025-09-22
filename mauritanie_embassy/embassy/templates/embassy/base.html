@@ -1,0 +1,94 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}سفارة موريتانيا في كندا{% endblock %}</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <img src="{% static 'image/2.png' %}" class="1" width="100" height="100" <h1>سفارة الجمهورية الإسلامية الموريتانية بكندا</h1>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu" >
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link" href="/">الرئيسية</a></li>
+                <li class="nav-item"><a class="nav-link" href="/service/">الخدمات</a></li>
+                <li class="nav-item"><a class="nav-link" href="/home/">تسجيل المواطنين</a></li>
+                <li class="nav-item"><a class="nav-link" href="/gallery/">معرض الصور</a></li>
+                <li class="nav-item"><a class="nav-link" href="/index/">الإعلانات</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container mt-4">
+    {% block content %}{% endblock %}
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+
+
+
+
+
+<!-- All JS Plugins -->
+    <script src="js/plugins.js"></script>
+
+    <!-- Main JS -->
+	<script src="js/acmeticker.js"></script>
+	<script type="text/javascript">
+		 jQuery(document).ready(function ($) {
+        $('.my-news-ticker').AcmeTicker({
+            type:'typewriter',/*horizontal/horizontal/Marquee/type*/
+            direction: 'left',/*up/down/left/right*/
+            speed:50,/*true/false/number*/ /*For vertical/horizontal 600*//*For marquee 0.05*//*For typewriter 50*/
+            controls: {
+                prev: $('.acme-news-ticker-prev'),/*Can be used for horizontal/horizontal/typewriter*//*not work for marquee*/
+                toggle: $('.acme-news-ticker-pause'),/*Can be used for horizontal/horizontal/typewriter*//*not work for marquee*/
+                next: $('.acme-news-ticker-next')/*Can be used for horizontal/horizontal/marquee/typewriter*/
+            }
+        });
+    })
+
+	</script>
+	
+	
+	 <script src="js/main.js?v=1755089709"></script>
+
+
+
+
+
+
+
+
+
+     <br><br><br><br><br><br>
+<div class="ltn_copyright-area ltn_copyright-2 plr--5" style="background:rgba(7, 151, 72, 0.85);font-size: 15px;">
+            <div class="container-fluid ltn__border-top-2">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="ltn__copyright-design clearfix text-center">
+                            <p style="color:#fff !important"><b>سفارة الجمهوريةالإسلامية الموريتانية بكندا</b><br />   جميع الحقوق محفوظة © 2025   <a href="https://edisoft.dz" target="_blank" style="color:#"></a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+	
+</body>
+</html>
